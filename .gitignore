@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+bookings.db
+bookings.db-*
+.DS_Store
